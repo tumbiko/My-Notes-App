@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "883768525448",
+    "project_id": "my-notes-2d56d",
+    "storage_bucket": "my-notes-2d56d.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:883768525448:android:1f4883f1e205fd374ed53d",
+        "android_client_info": {
+          "package_name": "com.example.mynotes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEn8WSCkM75wtZl2UoAao1qimXyO0dCSA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
